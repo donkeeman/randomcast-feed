@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T15:31:17.776Z",
+  "updatedAt": "2026-12-03T15:27:20.581Z",
   "episodes": [
+    {
+      "id": "2026-12-05-morning",
+      "date": "2026-12-05",
+      "slot": "morning",
+      "title": "기름 터지면 로또? 아니 그거 네덜란드병이다 — 자원의 저주 제대로 파보기",
+      "topic": "자원의 저주(Resource Curse)와 네덜란드병(Dutch Disease) — 석유·가스·광물 수출이 어떻게 한 나라의 제조업과 민주주의를 동시에 갈아먹는가",
+      "category": "개발",
+      "summary": "기름 터지면 다 노르웨이 되는 줄 아냐. 나이지리아·베네수엘라가 왜 더 가난해졌는지, 네덜란드병의 메커니즘부터 가이아나의 현재진행형 실험까지 파헤친다.",
+      "estimatedSeconds": 2543,
+      "url": "episodes/2026-12-05-morning.json"
+    },
     {
       "id": "2026-12-04-morning",
       "date": "2026-12-04",
