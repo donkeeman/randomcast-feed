@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T15:24:44.863Z",
+  "updatedAt": "2026-12-10T15:32:42.814Z",
   "episodes": [
+    {
+      "id": "2026-12-12-morning",
+      "date": "2026-12-12",
+      "slot": "morning",
+      "title": "가습기 틀었다가 폐가 돌처럼 굳어버린 사람들 — 가습기살균제 참사의 전말",
+      "topic": "가습기살균제 참사 — PHMG/PGH 성분 흡입독성 미검증과 폐섬유화 피해의 전말",
+      "category": "사회",
+      "summary": "가습기 살균제 성분이 왜 폐를 돌처럼 굳게 만들었는지, 정부와 기업이 왜 10년 넘게 책임을 피했는지 팩트로 깐다.",
+      "estimatedSeconds": 2439,
+      "url": "episodes/2026-12-12-morning.json"
+    },
     {
       "id": "2026-12-11-evening",
       "date": "2026-12-11",
